@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sourav Mondal Official</title>
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(135deg,#061b40,#0879bd);
+  color: white;
+  text-align: center;
+}
+header { padding: 65px 15px; }
+h1 { font-size: 36px; }
+section {
+  background: white;
+  color: #123;
+  margin: 20px;
+  padding: 25px;
+  border-radius: 18px;
+}
+a { color: #0879bd; }
+</style>
+</head>
+<body>
+<header>
+<h1>Sourav Mondal Official</h1>
+<p>Welcome to My Creative World</p>
+</header>
+<section>
+<h2>About Me</h2>
+<p>I am a Class 9 student.</p>
+<p>My hobbies are Drawing, Writing and Playing.</p>
+</section>
+<section>
+<h2>My Art Gallery 🎨</h2>
+<p>My creative drawings will be displayed here.</p>
+</section>
+<section>
+<h2>My YouTube Channel</h2>
+<a href="https://youtube.com/@mitasamanta-y8s">Visit My YouTube Channel</a>
+</section>
+</body>
+</html>
